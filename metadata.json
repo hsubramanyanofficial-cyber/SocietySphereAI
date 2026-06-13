@@ -1,0 +1,6 @@
+{
+  "name": "SocietySphere AI",
+  "description": "AI-powered Housing Society ERP, Accounting, and Financial Management Platform for gated communities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
